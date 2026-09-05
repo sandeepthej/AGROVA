@@ -6,7 +6,6 @@
   "scripts": {
     "start": "npx http-server -p 8000 -o",
     "dev": "npx http-server -p 8000 -o",
-    "build": "echo 'No build required for static site'",
     "deploy": "echo 'Deploy to your preferred hosting service'"
   },
   "keywords": [
